@@ -1,6 +1,6 @@
 # 作业提交字段草稿
 
-> 状态：仓库和页面尚未公开发布。以下两个链接按已登录 GitHub 账号和本仓库名称生成；完成 `README.md` 中的发布步骤并确认页面可访问后再提交。
+> 状态：已公开发布到 GitHub，并通过 GitHub Actions 部署到 GitHub Pages。以下字段可直接用于作业提交。
 
 1. **GitHub 用户名**：`liuwenjun6666`
 2. **仓库名称**：`soil-carbon-ai4s`

@@ -83,26 +83,26 @@ python -m http.server 8000 --directory .\docs
 - 核验结果写入 `docs/data/verification.json` 后随站点公开；
 - DOI 或标签发生变化时，应先修改 `data/papers.json`，再重新运行分析和测试。
 
-## 发布到 GitHub Pages
+## 公开地址与后续更新
 
-仓库预计名为 `soil-carbon-ai4s`。创建并推送公开仓库前，请先确认公开内容和作业规则：
+项目已公开发布，任何人均可访问、下载和复用：
+
+- 仓库：<https://github.com/liuwenjun6666/soil-carbon-ai4s>
+- Pages：<https://liuwenjun6666.github.io/soil-carbon-ai4s/>
+- v1.0.0：<https://github.com/liuwenjun6666/soil-carbon-ai4s/releases/tag/v1.0.0>
+- 源码包：<https://github.com/liuwenjun6666/soil-carbon-ai4s/releases/download/v1.0.0/soil-carbon-ai4s-v1.0.0.zip>
+
+后续修改项目后，运行测试并推送 `main`；`.github/workflows/pages.yml` 会重新生成分析输出并部署 `docs/`：
 
 ```powershell
-git init -b main
+python .\scripts\analyze.py
+python -m unittest discover -s .\tests -v
 git add .
-git commit -m "Build soil-carbon translation skill and AI4S evidence map"
-gh repo create liuwenjun6666/soil-carbon-ai4s `
-  --public --source . --remote origin --push
-gh api -X POST repos/liuwenjun6666/soil-carbon-ai4s/pages `
-  -f build_type=workflow
+git commit -m "Describe the update"
+git push origin main
 ```
 
-推送后，`.github/workflows/pages.yml` 会把 `docs/` 部署为静态站点。公开地址应为：
-
-- 仓库：`https://github.com/liuwenjun6666/soil-carbon-ai4s`
-- Pages：`https://liuwenjun6666.github.io/soil-carbon-ai4s/`
-
-如首次运行工作流时 Pages 尚未启用，可在仓库 **Settings → Pages → Build and deployment** 选择 **GitHub Actions**，再手动运行工作流。
+也可在仓库的 **Actions → Deploy GitHub Pages** 页面手动运行工作流。
 
 ## 许可证
 
