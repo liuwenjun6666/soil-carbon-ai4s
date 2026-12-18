@@ -1,0 +1,262 @@
+{
+  "generated_for": "2026-12-18",
+  "summary": {
+    "total": 22,
+    "doi_unique": 22,
+    "papers_with_doi": 22,
+    "multi_theme": 9,
+    "earliest_year": 2002,
+    "latest_year": 2023,
+    "journal_count": 14
+  },
+  "themes": [
+    {
+      "key": "pore",
+      "label": "孔隙与微生境",
+      "count": 4,
+      "share": 0.1818,
+      "color": "#1f7a68"
+    },
+    {
+      "key": "cue",
+      "label": "微生物碳利用效率",
+      "count": 7,
+      "share": 0.3182,
+      "color": "#d97706"
+    },
+    {
+      "key": "fixation",
+      "label": "CO₂ 固定与微生物源碳",
+      "count": 7,
+      "share": 0.3182,
+      "color": "#2b6cb0"
+    },
+    {
+      "key": "stabilization",
+      "label": "有机碳稳定化",
+      "count": 13,
+      "share": 0.5909,
+      "color": "#7c4d9e"
+    }
+  ],
+  "evidence_types": [
+    {
+      "key": "review_theory",
+      "label": "综述/理论",
+      "count": 11,
+      "share": 0.5,
+      "color": "#2f855a"
+    },
+    {
+      "key": "experiment",
+      "label": "实验/观测",
+      "count": 8,
+      "share": 0.3636,
+      "color": "#d97706"
+    },
+    {
+      "key": "model_synthesis",
+      "label": "模型/定量综合",
+      "count": 3,
+      "share": 0.1364,
+      "color": "#3c5f9e"
+    }
+  ],
+  "cross_theme": {
+    "pore": {
+      "pore": 4,
+      "cue": 0,
+      "fixation": 0,
+      "stabilization": 2
+    },
+    "cue": {
+      "pore": 0,
+      "cue": 7,
+      "fixation": 1,
+      "stabilization": 2
+    },
+    "fixation": {
+      "pore": 0,
+      "cue": 1,
+      "fixation": 7,
+      "stabilization": 4
+    },
+    "stabilization": {
+      "pore": 2,
+      "cue": 2,
+      "fixation": 4,
+      "stabilization": 13
+    }
+  },
+  "periods": [
+    {
+      "label": "2002–2010",
+      "start": 2002,
+      "end": 2010,
+      "total": 6,
+      "evidence": {
+        "review_theory": 2,
+        "experiment": 3,
+        "model_synthesis": 1
+      }
+    },
+    {
+      "label": "2011–2015",
+      "start": 2011,
+      "end": 2015,
+      "total": 8,
+      "evidence": {
+        "review_theory": 5,
+        "experiment": 3,
+        "model_synthesis": 0
+      }
+    },
+    {
+      "label": "2016–2020",
+      "start": 2016,
+      "end": 2020,
+      "total": 6,
+      "evidence": {
+        "review_theory": 3,
+        "experiment": 2,
+        "model_synthesis": 1
+      }
+    },
+    {
+      "label": "2021–2023",
+      "start": 2021,
+      "end": 2023,
+      "total": 2,
+      "evidence": {
+        "review_theory": 1,
+        "experiment": 0,
+        "model_synthesis": 1
+      }
+    }
+  ],
+  "years": [
+    {
+      "year": 2002,
+      "count": 1
+    },
+    {
+      "year": 2003,
+      "count": 1
+    },
+    {
+      "year": 2005,
+      "count": 1
+    },
+    {
+      "year": 2006,
+      "count": 1
+    },
+    {
+      "year": 2010,
+      "count": 2
+    },
+    {
+      "year": 2011,
+      "count": 2
+    },
+    {
+      "year": 2012,
+      "count": 2
+    },
+    {
+      "year": 2013,
+      "count": 2
+    },
+    {
+      "year": 2015,
+      "count": 2
+    },
+    {
+      "year": 2016,
+      "count": 1
+    },
+    {
+      "year": 2017,
+      "count": 2
+    },
+    {
+      "year": 2018,
+      "count": 1
+    },
+    {
+      "year": 2019,
+      "count": 2
+    },
+    {
+      "year": 2021,
+      "count": 1
+    },
+    {
+      "year": 2023,
+      "count": 1
+    }
+  ],
+  "journals": [
+    {
+      "name": "Global Change Biology",
+      "count": 3
+    },
+    {
+      "name": "Nature",
+      "count": 3
+    },
+    {
+      "name": "Frontiers in Microbiology",
+      "count": 2
+    },
+    {
+      "name": "Nature Communications",
+      "count": 2
+    },
+    {
+      "name": "Plant and Soil",
+      "count": 2
+    },
+    {
+      "name": "Soil Biology and Biochemistry",
+      "count": 2
+    },
+    {
+      "name": "Biogeochemistry",
+      "count": 1
+    },
+    {
+      "name": "Biogeosciences",
+      "count": 1
+    },
+    {
+      "name": "FEMS Microbiology Ecology",
+      "count": 1
+    },
+    {
+      "name": "Geoderma",
+      "count": 1
+    },
+    {
+      "name": "Nature Climate Change",
+      "count": 1
+    },
+    {
+      "name": "Nature Geoscience",
+      "count": 1
+    },
+    {
+      "name": "Nature Microbiology",
+      "count": 1
+    },
+    {
+      "name": "New Phytologist",
+      "count": 1
+    }
+  ],
+  "definitions": {
+    "theme_scope": "主题为多标签；一篇文献可同时讨论合成代谢、残体形成与长期稳定化。",
+    "evidence_scope": "证据类型是按文章设计和题目范围标注的教学用粗分类，不替代系统评价或全文方法学审查。",
+    "unit_of_analysis": "DOI 唯一的文献记录；计数反映本清单覆盖，不代表领域文献总体比例。"
+  }
+}

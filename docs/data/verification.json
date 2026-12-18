@@ -1,0 +1,324 @@
+{
+  "checked_at_utc": "2026-12-18T13:58:26+00:00",
+  "source": "data/papers.json",
+  "service": "Crossref REST API",
+  "total": 22,
+  "resolved": 22,
+  "title_matches": 22,
+  "year_matches": 22,
+  "failures": [],
+  "results": [
+    {
+      "id": "L01",
+      "doi": "10.1023/A:1016125726789",
+      "doi_url": "https://doi.org/10.1023/A:1016125726789",
+      "status": "resolved",
+      "remote_title": "Stabilization mechanisms of soil organic matter: Implications for C-saturation of soils",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2002
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1023%2FA%3A1016125726789"
+    },
+    {
+      "id": "L02",
+      "doi": "10.1007/s10533-005-0712-6",
+      "doi_url": "https://doi.org/10.1007/s10533-005-0712-6",
+      "status": "resolved",
+      "remote_title": "Stabilization of Soil Organic Matter: Association with Minerals or Chemical Recalcitrance?",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2006
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1007%2Fs10533-005-0712-6"
+    },
+    {
+      "id": "L03",
+      "doi": "10.1016/S0168-6496(03)00027-8",
+      "doi_url": "https://doi.org/10.1016/S0168-6496(03)00027-8",
+      "status": "resolved",
+      "remote_title": "Spatial distribution of bacterial communities and their relationships with the micro-architecture of soil",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2003
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1016%2FS0168-6496%2803%2900027-8"
+    },
+    {
+      "id": "L04",
+      "doi": "10.1007/s11104-004-0483-1",
+      "doi_url": "https://doi.org/10.1007/s11104-004-0483-1",
+      "status": "resolved",
+      "remote_title": "Non-phototrophic CO 2 fixation by soil microorganisms",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2005
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1007%2Fs11104-004-0483-1"
+    },
+    {
+      "id": "L05",
+      "doi": "10.1016/j.soilbio.2010.10.010",
+      "doi_url": "https://doi.org/10.1016/j.soilbio.2010.10.010",
+      "status": "resolved",
+      "remote_title": "Microbial biogeography at the soil pore scale",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2010,
+        2011
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.soilbio.2010.10.010"
+    },
+    {
+      "id": "L06",
+      "doi": "10.1038/ngeo846",
+      "doi_url": "https://doi.org/10.1038/ngeo846",
+      "status": "resolved",
+      "remote_title": "Soil-carbon response to warming dependent on microbial physiology",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2010
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1038%2Fngeo846"
+    },
+    {
+      "id": "L07",
+      "doi": "10.1038/nature10386",
+      "doi_url": "https://doi.org/10.1038/nature10386",
+      "status": "resolved",
+      "remote_title": "Persistence of soil organic matter as an ecosystem property",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2011
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1038%2Fnature10386"
+    },
+    {
+      "id": "L08",
+      "doi": "10.1111/j.1365-2486.2010.02278.x",
+      "doi_url": "https://doi.org/10.1111/j.1365-2486.2010.02278.x",
+      "status": "resolved",
+      "remote_title": "Old and stable soil organic matter is not necessarily chemically recalcitrant: implications for modeling concepts and temperature sensitivity",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2010,
+        2011
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1111%2Fj.1365-2486.2010.02278.x"
+    },
+    {
+      "id": "L09",
+      "doi": "10.1111/j.1469-8137.2012.04225.x",
+      "doi_url": "https://doi.org/10.1111/j.1469-8137.2012.04225.x",
+      "status": "resolved",
+      "remote_title": "Environmental and stoichiometric controls on microbial carbon‐use efficiency in soils",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2012
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1111%2Fj.1469-8137.2012.04225.x"
+    },
+    {
+      "id": "L10",
+      "doi": "10.3389/fmicb.2012.00348",
+      "doi_url": "https://doi.org/10.3389/fmicb.2012.00348",
+      "status": "resolved",
+      "remote_title": "Microbial control over carbon cycling in soil",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2012
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.3389%2Ffmicb.2012.00348"
+    },
+    {
+      "id": "L11",
+      "doi": "10.1111/gcb.12113",
+      "doi_url": "https://doi.org/10.1111/gcb.12113",
+      "status": "resolved",
+      "remote_title": "The\n                    <scp>M</scp>\n                    icrobial\n                    <scp>E</scp>\n                    fficiency‐\n                    <scp>M</scp>\n                    atrix\n                    <scp>S</scp>\n                    tabilization (\n                    <scp>MEMS</scp>\n                    ) framework integrates plant litter decomposition with soil organic matter stabilization: do labile plant inputs form stable soil organic matter?",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2012,
+        2013
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1111%2Fgcb.12113"
+    },
+    {
+      "id": "L12",
+      "doi": "10.1038/nclimate1796",
+      "doi_url": "https://doi.org/10.1038/nclimate1796",
+      "status": "resolved",
+      "remote_title": "The temperature response of soil microbial efficiency and its feedback to climate",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2013
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1038%2Fnclimate1796"
+    },
+    {
+      "id": "L13",
+      "doi": "10.3389/fmicb.2015.00379",
+      "doi_url": "https://doi.org/10.3389/fmicb.2015.00379",
+      "status": "resolved",
+      "remote_title": "Cropping systems modulate the rate and magnitude of soil microbial autotrophic CO2 fixation in soil",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2015
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.3389%2Ffmicb.2015.00379"
+    },
+    {
+      "id": "L14",
+      "doi": "10.1038/nature16069",
+      "doi_url": "https://doi.org/10.1038/nature16069",
+      "status": "resolved",
+      "remote_title": "The contentious nature of soil organic matter",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2015
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1038%2Fnature16069"
+    },
+    {
+      "id": "L15",
+      "doi": "10.1038/ncomms13630",
+      "doi_url": "https://doi.org/10.1038/ncomms13630",
+      "status": "resolved",
+      "remote_title": "Direct evidence for microbial-derived soil organic matter formation and its ecophysiological controls",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2016
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1038%2Fncomms13630"
+    },
+    {
+      "id": "L16",
+      "doi": "10.1038/nmicrobiol.2017.105",
+      "doi_url": "https://doi.org/10.1038/nmicrobiol.2017.105",
+      "status": "resolved",
+      "remote_title": "The importance of anabolism in microbial control over soil carbon storage",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2017
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1038%2Fnmicrobiol.2017.105"
+    },
+    {
+      "id": "L17",
+      "doi": "10.1016/j.geoderma.2016.06.027",
+      "doi_url": "https://doi.org/10.1016/j.geoderma.2016.06.027",
+      "status": "resolved",
+      "remote_title": "Soil pores and their contributions to soil carbon processes",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2016,
+        2017
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.geoderma.2016.06.027"
+    },
+    {
+      "id": "L18",
+      "doi": "10.5194/bg-15-5929-2018",
+      "doi_url": "https://doi.org/10.5194/bg-15-5929-2018",
+      "status": "resolved",
+      "remote_title": "Reviews and syntheses: Carbon use efficiency from organisms to ecosystems – definitions, theories, and empirical evidence",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2018
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.5194%2Fbg-15-5929-2018"
+    },
+    {
+      "id": "L19",
+      "doi": "10.1111/gcb.14781",
+      "doi_url": "https://doi.org/10.1111/gcb.14781",
+      "status": "resolved",
+      "remote_title": "Quantitative assessment of microbial necromass contribution to soil organic matter",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2019
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1111%2Fgcb.14781"
+    },
+    {
+      "id": "L20",
+      "doi": "10.1038/s41467-019-11057-4",
+      "doi_url": "https://doi.org/10.1038/s41467-019-11057-4",
+      "status": "resolved",
+      "remote_title": "Microbial spatial footprint as a driver of soil carbon stabilization",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2019
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1038%2Fs41467-019-11057-4"
+    },
+    {
+      "id": "L21",
+      "doi": "10.1016/j.soilbio.2021.108189",
+      "doi_url": "https://doi.org/10.1016/j.soilbio.2021.108189",
+      "status": "resolved",
+      "remote_title": "Plant- or microbial-derived? A review on the molecular composition of stabilized soil organic matter",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2021
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.soilbio.2021.108189"
+    },
+    {
+      "id": "L22",
+      "doi": "10.1038/s41586-023-06042-3",
+      "doi_url": "https://doi.org/10.1038/s41586-023-06042-3",
+      "status": "resolved",
+      "remote_title": "Microbial carbon use efficiency promotes global soil carbon storage",
+      "title_similarity": 1.0,
+      "title_matches": true,
+      "remote_years": [
+        2023
+      ],
+      "year_matches": true,
+      "crossref_url": "https://api.crossref.org/works/10.1038%2Fs41586-023-06042-3"
+    }
+  ]
+}

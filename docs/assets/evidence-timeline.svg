@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" role="img" aria-labelledby="title desc">
+  <title id="title">证据类型的时间分布</title>
+  <desc id="desc">2002–2010共6篇；2011–2015共8篇；2016–2020共6篇；2021–2023共2篇</desc>
+  <style>
+    text { font-family: "Segoe UI", "Microsoft YaHei", Arial, sans-serif; fill: #1c2a24; }
+    .title { font-size: 22px; font-weight: 600; }
+    .subtitle { font-size: 13px; fill: #5b6d64; }
+    .label { font-size: 14px; }
+    .value { font-size: 13px; font-weight: 600; }
+    .grid { stroke: #dce5df; stroke-width: 1; }
+    .axis { stroke: #9fb2a7; stroke-width: 1; }
+  </style>
+  <rect width="920" height="440" rx="18" fill="#f7faf8"/>
+  <text class="title" x="36" y="46">证据类型的时间分布</text>
+  <text class="subtitle" x="36" y="72">按发表时段堆叠；n = 22，以 DOI 文献记录为单位</text>
+  <line class="grid" x1="88" y1="398.0" x2="884" y2="398.0"/>
+  <text class="subtitle" x="74" y="402.0" text-anchor="end">0</text>
+  <line class="grid" x1="88" y1="368.4" x2="884" y2="368.4"/>
+  <text class="subtitle" x="74" y="372.4" text-anchor="end">1</text>
+  <line class="grid" x1="88" y1="338.9" x2="884" y2="338.9"/>
+  <text class="subtitle" x="74" y="342.9" text-anchor="end">2</text>
+  <line class="grid" x1="88" y1="309.3" x2="884" y2="309.3"/>
+  <text class="subtitle" x="74" y="313.3" text-anchor="end">3</text>
+  <line class="grid" x1="88" y1="279.8" x2="884" y2="279.8"/>
+  <text class="subtitle" x="74" y="283.8" text-anchor="end">4</text>
+  <line class="grid" x1="88" y1="250.2" x2="884" y2="250.2"/>
+  <text class="subtitle" x="74" y="254.2" text-anchor="end">5</text>
+  <line class="grid" x1="88" y1="220.7" x2="884" y2="220.7"/>
+  <text class="subtitle" x="74" y="224.7" text-anchor="end">6</text>
+  <line class="grid" x1="88" y1="191.1" x2="884" y2="191.1"/>
+  <text class="subtitle" x="74" y="195.1" text-anchor="end">7</text>
+  <line class="grid" x1="88" y1="161.6" x2="884" y2="161.6"/>
+  <text class="subtitle" x="74" y="165.6" text-anchor="end">8</text>
+  <line class="grid" x1="88" y1="132.0" x2="884" y2="132.0"/>
+  <text class="subtitle" x="74" y="136.0" text-anchor="end">9</text>
+  <line class="axis" x1="88" y1="398" x2="884" y2="398"/>
+  <text class="subtitle" x="28" y="265.0" transform="rotate(-90 28 265.0)" text-anchor="middle">文献数（篇）</text>
+  <rect x="139.5" y="368.4" width="96" height="29.6" fill="#3c5f9e"/>
+  <rect x="139.5" y="279.8" width="96" height="88.7" fill="#d97706"/>
+  <rect x="139.5" y="220.7" width="96" height="59.1" fill="#2f855a"/>
+  <text class="value" x="187.5" y="210.7" text-anchor="middle">6 篇</text>
+  <text class="label" x="187.5" y="424" text-anchor="middle">2002–2010</text>
+  <rect x="338.5" y="309.3" width="96" height="88.7" fill="#d97706"/>
+  <rect x="338.5" y="161.6" width="96" height="147.8" fill="#2f855a"/>
+  <text class="value" x="386.5" y="151.6" text-anchor="middle">8 篇</text>
+  <text class="label" x="386.5" y="424" text-anchor="middle">2011–2015</text>
+  <rect x="537.5" y="368.4" width="96" height="29.6" fill="#3c5f9e"/>
+  <rect x="537.5" y="309.3" width="96" height="59.1" fill="#d97706"/>
+  <rect x="537.5" y="220.7" width="96" height="88.7" fill="#2f855a"/>
+  <text class="value" x="585.5" y="210.7" text-anchor="middle">6 篇</text>
+  <text class="label" x="585.5" y="424" text-anchor="middle">2016–2020</text>
+  <rect x="736.5" y="368.4" width="96" height="29.6" fill="#3c5f9e"/>
+  <rect x="736.5" y="338.9" width="96" height="29.6" fill="#2f855a"/>
+  <text class="value" x="784.5" y="328.9" text-anchor="middle">2 篇</text>
+  <text class="label" x="784.5" y="424" text-anchor="middle">2021–2023</text>
+  <rect x="88" y="86" width="16" height="16" rx="4" fill="#2f855a"/>
+  <text class="subtitle" x="111" y="99">综述/理论</text>
+  <rect x="260" y="86" width="16" height="16" rx="4" fill="#d97706"/>
+  <text class="subtitle" x="283" y="99">实验/观测</text>
+  <rect x="432" y="86" width="16" height="16" rx="4" fill="#3c5f9e"/>
+  <text class="subtitle" x="455" y="99">模型/定量综合</text>
+</svg>

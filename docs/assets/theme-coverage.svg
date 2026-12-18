@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" role="img" aria-labelledby="title desc">
+  <title id="title">四类研究主题的文献覆盖</title>
+  <desc id="desc">孔隙与微生境 4 篇；微生物碳利用效率 7 篇；CO₂ 固定与微生物源碳 7 篇；有机碳稳定化 13 篇</desc>
+  <style>
+    text { font-family: "Segoe UI", "Microsoft YaHei", Arial, sans-serif; fill: #1c2a24; }
+    .title { font-size: 22px; font-weight: 600; }
+    .subtitle { font-size: 13px; fill: #5b6d64; }
+    .label { font-size: 14px; }
+    .value { font-size: 13px; font-weight: 600; }
+    .grid { stroke: #dce5df; stroke-width: 1; }
+    .axis { stroke: #9fb2a7; stroke-width: 1; }
+  </style>
+  <rect width="920" height="430" rx="18" fill="#f7faf8"/>
+  <text class="title" x="36" y="46">四类研究主题的文献覆盖</text>
+  <text class="subtitle" x="36" y="72">n = 22；允许一篇文章同时进入多个主题</text>
+  <line class="grid" x1="245.0" y1="94" x2="245.0" y2="366"/>
+  <text class="subtitle" x="245.0" y="392" text-anchor="middle">0</text>
+  <line class="grid" x1="336.5" y1="94" x2="336.5" y2="366"/>
+  <text class="subtitle" x="336.5" y="392" text-anchor="middle">2</text>
+  <line class="grid" x1="428.1" y1="94" x2="428.1" y2="366"/>
+  <text class="subtitle" x="428.1" y="392" text-anchor="middle">4</text>
+  <line class="grid" x1="519.6" y1="94" x2="519.6" y2="366"/>
+  <text class="subtitle" x="519.6" y="392" text-anchor="middle">6</text>
+  <line class="grid" x1="611.2" y1="94" x2="611.2" y2="366"/>
+  <text class="subtitle" x="611.2" y="392" text-anchor="middle">8</text>
+  <line class="grid" x1="702.7" y1="94" x2="702.7" y2="366"/>
+  <text class="subtitle" x="702.7" y="392" text-anchor="middle">10</text>
+  <line class="grid" x1="794.2" y1="94" x2="794.2" y2="366"/>
+  <text class="subtitle" x="794.2" y="392" text-anchor="middle">12</text>
+  <line class="grid" x1="885.8" y1="94" x2="885.8" y2="366"/>
+  <text class="subtitle" x="885.8" y="392" text-anchor="middle">14</text>
+  <text class="subtitle" x="542.5" y="418" text-anchor="middle">文献数（篇）</text>
+  <text class="label" x="227" y="134" text-anchor="end">孔隙与微生境</text>
+  <rect x="245" y="108" width="183.1" height="34" rx="6" fill="#1f7a68"/>
+  <text class="value" x="440.1" y="131">4 篇</text>
+  <text class="label" x="227" y="200" text-anchor="end">微生物碳利用效率</text>
+  <rect x="245" y="174" width="320.4" height="34" rx="6" fill="#d97706"/>
+  <text class="value" x="577.4" y="197">7 篇</text>
+  <text class="label" x="227" y="266" text-anchor="end">CO₂ 固定与微生物源碳</text>
+  <rect x="245" y="240" width="320.4" height="34" rx="6" fill="#2b6cb0"/>
+  <text class="value" x="577.4" y="263">7 篇</text>
+  <text class="label" x="227" y="332" text-anchor="end">有机碳稳定化</text>
+  <rect x="245" y="306" width="595.0" height="34" rx="6" fill="#7c4d9e"/>
+  <text class="value" x="852.0" y="329">13 篇</text>
+</svg>
